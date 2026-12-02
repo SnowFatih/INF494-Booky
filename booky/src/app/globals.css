@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Identité visuelle Booky — beige / crème / marron */
+  --color-cream: #f4ecdf;
+  --color-sand: #eaddc7;
+  --color-card: #fffdf9;
+  --color-bark: #7a5230;
+  --color-bark-dark: #3f2d20;
+  --color-cocoa: #6b533f;
+  --color-muted: #9c8a74;
+  --color-heart: #b4471f;
+  --color-line: #e4d7c2;
+
+  --font-sans: var(--font-nunito);
+  --font-display: var(--font-fraunces);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-bark-dark);
+}
+
+/* Respecte l'encoche / home indicator en mode PWA standalone */
+.pb-safe {
+  padding-bottom: calc(0.5rem + env(safe-area-inset-bottom));
+}
+
+/* Masque la barre de défilement des carrousels horizontaux */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
